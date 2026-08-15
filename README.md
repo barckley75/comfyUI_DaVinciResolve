@@ -1,3 +1,5 @@
+
+
 ### Comprehensive Guide for Using the Text-to-Speech Node and Saving Audio to DaVinci Resolve Studio
 ## These nodes don't work with the free version of DaVinci Resolve.
 
@@ -8,7 +10,7 @@ How to use the Text-to-Speech (TTS) node and save the generated audio to DaVinci
 2. **DaVinci Resolve Studio** installed and running.
 3. Basic understanding of how to use nodes in ComfyUI.
 4. Access to OpenAI API for voice generation (optional, if not using default voices).
-5. Install OpenAI API via pip
+5. Install the OpenAI Python package via pip (`pip install openai`)
 
 ---
 
@@ -79,4 +81,3 @@ Here’s an example workflow to illustrate the process:
 Happy editing!
 
 Contributing
-
